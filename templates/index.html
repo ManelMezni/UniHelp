@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>UniHelp AI</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:linear-gradient(135deg,#007BFF,#00c6ff);
+margin:0;
+}
+
+.container{
+
+width:700px;
+margin:auto;
+background:white;
+margin-top:40px;
+padding:30px;
+border-radius:15px;
+box-shadow:0px 5px 25px rgba(0,0,0,0.2);
+
+}
+
+h1{
+
+text-align:center;
+color:#007BFF;
+
+}
+
+input{
+
+width:80%;
+padding:12px;
+border-radius:8px;
+border:1px solid gray;
+
+}
+
+button{
+
+padding:12px 20px;
+background:#007BFF;
+color:white;
+border:none;
+border-radius:8px;
+cursor:pointer;
+
+}
+
+button:hover{
+
+background:#0056b3;
+
+}
+
+.answer{
+
+margin-top:20px;
+padding:20px;
+background:#f4f6f9;
+border-radius:10px;
+
+}
+
+.email{
+
+margin-top:20px;
+padding:20px;
+background:#e8f5e9;
+border-radius:10px;
+white-space:pre-line;
+
+}
+
+select{
+
+padding:10px;
+border-radius:8px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🎓 UniHelp AI</h1>
+
+<p align="center">
+Smart University Assistant
+</p>
+
+<hr>
+
+<h3>Ask UniHelp</h3>
+
+<form action="/ask" method="post">
+
+<input name="question"
+placeholder="Example: How to register ?">
+
+<br><br>
+
+<button>Ask</button>
+
+</form>
+
+
+{% if answer %}
+
+<div class="answer">
+
+<b>Answer:</b>
+
+<br><br>
+
+{{answer}}
+
+</div>
+
+{% endif %}
+
+<hr>
+
+<h3>Email Generator</h3>
+
+<form action="/email" method="post">
+
+<select name="email_type">
+
+<option value="certificate">
+Certificate Request
+</option>
+
+<option value="internship">
+Internship Request
+</option>
+
+<option value="absence">
+Absence Justification
+</option>
+
+</select>
+
+<br><br>
+
+<button>
+Generate Email
+</button>
+
+</form>
+
+
+{% if email %}
+
+<div class="email">
+
+{{email}}
+
+</div>
+
+{% endif %}
+
+
+</div>
+
+</body>
+
+</html>

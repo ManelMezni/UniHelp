@@ -1,0 +1,5 @@
+Certificates:
+
+Students can request certificates from administration.
+Processing time: 2 days.
+Cost: 5DT.
