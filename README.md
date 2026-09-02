@@ -4,7 +4,8 @@ An intelligent, RAG-powered AI assistant designed to help university students na
 
 ## 📊 Project Presentation
 You can view the full project architecture and pitch presentation here:
-👉 **[Link to Your Presentation PDF](uniHelp/Presentation%20-%20UniHelp%20%20%20AI%20Assistant.pdf)**
+👉 **[Link to Your Presentation PDF](Presentation%20-%20UniHelp%20%20%20AI%20Assistant.pdf)**
+
 
 ## 🚀 Features
 - **Smart Administrative RAG:** Uses a Chroma vector database to instantly fetch precise rules regarding absences, registration, and certificates.
