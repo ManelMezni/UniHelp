@@ -1,4 +1,4 @@
-# UniHelp: AI Academic Assistant (PFE Project)
+# UniHelp: AI Academic Assistant
 
 An intelligent, RAG-powered AI assistant designed to help university students navigate administrative processes, academic registration, internship agreements, and absence policies.
 
